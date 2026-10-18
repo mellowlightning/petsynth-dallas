@@ -1,0 +1,14 @@
+# Analysis environment (manifest, reports, QC). The model itself needs the
+# separate pinned env in code/sourcedata/karlsson_synthetic_taupet/requirements.txt
+# (Python 3.9, TensorFlow 2.8.0).
+name: dlbs-taupet
+channels: [conda-forge]
+dependencies:
+  - python=3.11
+  - pandas
+  - numpy
+  - matplotlib
+  - nibabel
+  - datalad
+  - git-annex
+  - git-lfs

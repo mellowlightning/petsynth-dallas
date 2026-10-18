@@ -1,0 +1,8 @@
+# Never commit imaging data or large outputs
+*.nii
+*.nii.gz
+*.hdf5
+outputs/
+sourcedata/
+__pycache__/
+.DS_Store

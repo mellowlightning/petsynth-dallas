@@ -1,0 +1,17 @@
+# Project configuration. Paths are filled in once the server location is known.
+dataset:
+  openneuro_id: ds004856
+  snapshot: "1.3.0"
+  bids_root: /path/to/dlbs-taupet          # TODO: server path
+model:
+  repo: https://github.com/DeMONLab-BioFINDER/karlsson_synthetic_taupet
+  commit: 4226694b0d3ca9d15e3a427f1f0bc49d0259a05e
+  weights: pretrained_models/unet_taupet_v1/weights_v1.hdf5
+  input_grid: [72, 90, 76]                 # voxels at 2 mm; MNI crop TBD
+eligibility:
+  t1w_rule: last_run                       # if several T1w runs, use the last
+  require_age: true
+validation:
+  max_mri_taupet_gap_years: null           # TBD with Simon
+  suvr_reference: inferior_cerebellar_cortex
+  smoothing_fwhm_mm: 7
