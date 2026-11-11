@@ -1,0 +1,7 @@
+# Preprocessing env (registration, crop, QC)
+name: dlbs-prep
+channels: [conda-forge]
+dependencies:
+  - python=3.11
+  - pip
+  - pip: [antspyx, templateflow, nibabel, matplotlib, numpy, pandas]

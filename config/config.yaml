@@ -12,6 +12,7 @@ eligibility:
   t1w_rule: last_run                       # if several T1w runs, use the last
   require_age: true
 validation:
-  max_mri_taupet_gap_years: null           # TBD with Simon
+  waves: [2]                               # decided Nov 2026: wave 2 pairs only (wave 3 tau is 2-4 yrs after MRI)
+  max_mri_taupet_gap_years: null
   suvr_reference: inferior_cerebellar_cortex
   smoothing_fwhm_mm: 7

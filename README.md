@@ -25,8 +25,8 @@ dlbs-taupet/                          # BIDS root on the server
 | 1. Download and pin source data and model | `scripts/01_download.sh` | written, untested on server |
 | 2. Session manifest + data dictionary | `scripts/02_build_manifest.py` | **done** |
 | 2b. Inventory report | `reports/make_inventory_report.py` | **done** |
-| 3. T1w preprocessing + QC report | `scripts/03_preprocess_t1.py` | to do (needs MNI crop spec) |
-| 4. Model input CSV + inference wrapper | `scripts/04_run_model.py` | to do |
+| 3. T1w preprocessing + QC images | `scripts/03_preprocess_t1.py` | written; provisional template/crop until authors confirm |
+| 4. Inference wrapper (keeps MNI header) | `scripts/04_run_model.py` | written, untested with real weights |
 | 5. Synthetic output QC | `scripts/05_qc_synthetic.py` | to do |
 | 6. Measured tau PET to SUVR | `scripts/06_process_measured_tau.py` | to do |
 | 7. Final longitudinal CSV + dictionary | `scripts/07_assemble.py` | to do |
